@@ -28,7 +28,7 @@ jobs:
         run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
 
       - name: Build APK
-        run: ./build.sh
+        run: bash build.sh
 
       - name: Upload APK ke GitHub Releases
         uses: softprops/action-gh-release@v2
